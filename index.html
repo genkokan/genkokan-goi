@@ -2214,7 +2214,7 @@ function renderVideoHome(){
     </button>`;
   }).join("");
   vidShell("授業動画", `<div class="sectitle">科目を選ぶ</div><div class="setgrid">${cards}</div>
-    <div class="actions" style="justify-content:flex-end;"><button class="btn" id="vadmin">＋ 動画を追加（館長用）</button></div>`);
+    <div class="actions" style="justify-content:flex-end;"><button class="btn" id="vadmin">＋ 動画を追加</button></div>`);
   document.getElementById("vadmin").addEventListener("click", renderAdminStart);
   stage.querySelectorAll("[data-vs]").forEach(b => b.addEventListener("click", () => renderVideoSubject(vidSubjects()[Number(b.dataset.vs)])));
 }
